@@ -1,0 +1,5 @@
+build
+mx.scratch
+*.bak
+!.settings
+screenlog.0
