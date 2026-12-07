@@ -165,13 +165,6 @@
  *   off                      Apaga la cinta, solo en modo manual
  *   modo <manual|nivel>      Manual: la cinta obedece a los comandos. Nivel: la mueve el MPU
  *
- * ===================== INDICE ===================== *
- *
- * Buscar con Ctrl+F el nombre exacto de cada seccion:
- *   INCLUDES Y DEFINES, VARIABLES GLOBALES, PROTOTIPOS, MAIN Y FSM, RELOJ, MCO, TEMPORIZADORES,
- *   UART, COMANDOS, I2C, MPU-6050, DS1307, OLED, CINTA WS2812, CALLBACKS
- *
- ******************************************************************************
  */
 
 /* ########################### INCLUDES Y DEFINES ########################### */
